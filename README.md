@@ -24,8 +24,9 @@ I design and ship **Compound AI systems** built around a clean separation of aut
 
 | Project | Scope & Status | Key Architecture | Links |
 |---|---|---|---|
+| **Multi-Agent Orchestration Hub** | `2026 · Local-First OS` *(Private Repo · Python + Vanilla JS + macOS Sandbox)* | Project org scaffolding (Boss → Leads → Specialists), role SOP / runtime decoupling (`role × agent × model × effort`), reusable self-evolving pipelines (`notes.md` + `workflow_memory/`), hybrid 7-agent subscriptions + 6 zero-plaintext APIs, **26+7 QA checks** | [Case Study](https://ssrqy.cn/work/#orchestrator) |
 | **Ta (祂)** | `2026 · Live Production v2.0.1` *(Private Repo · Android + Web PWA)* | 2-stage catalog recall (`<=70%` cap), 4-subject memory ownership + human edit locks, era-aware tool guard + Prompt Cache prefixing, zero-copy ZIP & SSE archive pipeline | [Live Web App](https://ssrqy.cn/ta/app/) · [Case Study](https://ssrqy.cn/work/#ta) |
-| **AI Ops Workbench** | `2026 · Production v1.5.0` *(Private Repo · Electron + SQLite v22)* | Hard LLM/tool decoupling with integer-cent BigInt commission ledger, DeepSeek-Harness 3-role memory isolation, read-only HIL drafting, 3-way Lark (Feishu) sync, **374 regression tests** | [Architecture](https://ssrqy.cn/work/#workbench) |
+| **Enterprise AI Copilot & Ledger** | `2026 · Production v1.5.0` *(Private Repo · Electron + SQLite v22)* | Hard LLM/tool decoupling with integer-cent BigInt commission ledger, DeepSeek-Harness 3-role memory isolation, read-only HIL drafting, 3-way Lark (Feishu) sync, **374 regression tests** | [Architecture](https://ssrqy.cn/work/#workbench) |
 | **Qianyu QQ Agent** | `2026 · Open Source v0.3.14` *(Python + pywebview + C#)* | Stateless DeepSeek-compatible API wrapper with per-account externalized memory, local doc search, and cleanly decoupled open-source distribution | [Repository](https://github.com/qy70/qianyu) |
 | **Agent Context Governance** | `2026 · Open Source Starter` *(Markdown + Node.js ESM)* | Reusable `AGENTS.md` multi-agent protocol, 3-file persistent topic KB template, and zero-dependency workspace hygiene checker | [Repository](https://github.com/qy70/agent-context-governance) |
 | **Directory-First Retrieval** | `2026 · Open Source Reference` *(Node.js ESM · zero deps · 20 tests)* | Lightweight catalog first, model selects groups, deterministic budgeted fetch second; resident layer and `70%` budget cap with truncation reports | [Repository](https://github.com/qy70/directory-first-retrieval) |
@@ -36,7 +37,7 @@ I design and ship **Compound AI systems** built around a clean separation of aut
 
 ### Multi-Agent Workflow & Engineering Stack
 
-- **Multi-Agent Orchestration:** Antigravity, Codex, DeepSeek-Harness, Grokbot, WorkBuddy
-- **Languages & Runtimes:** JavaScript / TypeScript (Node.js, Electron, PWA), Python
+- **Multi-Agent Orchestration:** Antigravity, Codex, Claude Code, DeepSeek-Harness, Grokbot, WorkBuddy, Kimi Code, Zhipu GLM
+- **Languages & Runtimes:** JavaScript / TypeScript (Node.js, Electron, PWA), Python, macOS Write Sandbox
 - **Data & Verification:** SQLite / IndexedDB, SQL, SSE Streaming, Lark (Feishu) Sync APIs, Headless Chrome CDP Automated QA
 - **Collaboration:** `UTC+8` (Zero time difference with Singapore SGT) · Async written technical collaboration in English & Chinese

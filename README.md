@@ -11,11 +11,13 @@ I work with operations teams to turn recurring tasks and business rules into sof
 
 ## Internal AI delivery
 
+**Xiyao Xinzhi Tech · FDE (Forward Deployed Engineer) · 2025.12 – Present**
+
 | What I built | How it fits the team's work | Evidence |
 |---|---|---|
-| **WeCom operations workbench** | Supports customer follow-up and AI reply drafts that staff review before sending. A code-owned ledger applies commission tiers and refund rules. | [Screenshots and architecture](https://ssrqy.cn/work/#workbench) |
-| **Multi-Agent Orchestration Hub** | Turns recurring work into reusable workflows with role-based assignments, human review, and fallback tools for failed steps. Built for the same operations team. | [Screenshots and architecture](https://ssrqy.cn/work/#orchestrator) |
-| **Channel lead registration system** | Built a CloudBase CRM to record lead sources, check duplicates, and assign ownership across five B2B channel teams. Shipped the Baojing Hangtu website. | [FDE case study](https://ssrqy.cn/work/#fde) · [Public website](https://aihangtu.com/) |
+| **WeCom operations workbench** | Built a workbench for the internal operations team, integrating WeCom and a suggested-reply API to support AI drafting and human review before sending. Encoded channel commission, tier-upgrade, and refund-clawback rules in the ledger, and verified them with automated tests. | [Screenshots and architecture](https://ssrqy.cn/work/#workbench) |
+| **Multi-Agent Orchestration Hub** | Turned the team's recurring tasks into reusable workflows, with role-based assignment, human review, and fallback tools when execution fails. | [Screenshots and architecture](https://ssrqy.cn/work/#orchestrator) |
+| **Channel lead registration system** | Launched the Baojing Hangtu website and built a lead-registration CRM on Tencent CloudBase to unify source tracking, duplicate-registration checks, and channel ownership, supporting follow-up by five B2B channel teams. | [FDE case study](https://ssrqy.cn/work/#fde) · [Public website](https://aihangtu.com/) |
 
 I use models for drafting and reasoning. Code handles permissions, customer IDs, and financial rules. I use automated regression tests to check those rules and human review for customer-facing sends.
 

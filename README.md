@@ -1,37 +1,36 @@
 # Hi, I'm Qianyu (Jiahua Wang)
 
-**Forward Deployed Engineer (FDE)** · Internal AI applications and workflow automation · Hong Kong (UTC+8)
+**Operations Lead (Internal FDE Responsibilities) · AI Systems & Workflow Delivery** · UTC+8 (SGT-Aligned) · Async Remote
 
-[![FDE Portfolio](https://img.shields.io/badge/FDE_Portfolio-ssrqy.cn%2Fwork-4f46e5?style=flat-square)](https://ssrqy.cn/work/?lang=en#fde)
-[![Digital Twin](https://img.shields.io/badge/Interactive_AI_Twin-ssrqy.cn-7c3aed?style=flat-square)](https://ssrqy.cn/)
-[![Resume PDF](https://img.shields.io/badge/FDE_Resume-PDF-0f766e?style=flat-square)](https://ssrqy.cn/resume/Qianyu-FDE-EN.pdf)
+[![Portfolio EN](https://img.shields.io/badge/Portfolio_EN-ssrqy.cn%2Fen-4f46e5?style=flat-square)](https://ssrqy.cn/en/)
+[![Interactive AI Twin](https://img.shields.io/badge/Interactive_AI_Twin-ssrqy.cn-7c3aed?style=flat-square)](https://ssrqy.cn/)
+[![EN Resume PDF](https://img.shields.io/badge/FDE_Resume_EN-PDF-0f766e?style=flat-square)](https://ssrqy.cn/resume/Qianyu-FDE-EN.pdf)
+[![ZH Resume PDF](https://img.shields.io/badge/FDE_Resume_ZH-PDF-0f766e?style=flat-square)](https://ssrqy.cn/resume/Qianyu-FDE-ZH.pdf)
 [![Email](https://img.shields.io/badge/Email-qy20040625%40gmail.com-374151?style=flat-square)](mailto:qy20040625@gmail.com)
 
-I work with operations teams to turn recurring tasks and business rules into software they can use. My recent work combined customer follow-up, channel operations, and multi-step team workflows.
+I bridge frontline business operations and production AI software delivery—turning lead-attribution disputes, refund settlements, and follow-up handoffs into deterministic rule engines, bounded context pipelines, and human-in-the-loop workflows.
 
-## Internal AI delivery
+## Internal AI & Operations Delivery
 
-**Xiyao Xinzhi Tech · FDE (Forward Deployed Engineer) · 2025.12 – Present**
-
-| What I built | How it fits the team's work | Evidence |
+| System | Engineering Architecture & Role | Live Showcase & Specs |
 |---|---|---|
-| **WeCom operations workbench** | Built a workbench for the internal operations team, integrating WeCom and a suggested-reply API to support AI drafting and human review before sending. Encoded channel commission, tier-upgrade, and refund-clawback rules in the ledger, and verified them with automated tests. | [Screenshots and architecture](https://ssrqy.cn/work/#workbench) |
-| **Multi-Agent Orchestration Hub** | Turned the team's recurring tasks into reusable workflows, with role-based assignment, human review, and fallback tools when execution fails. | [Screenshots and architecture](https://ssrqy.cn/work/#orchestrator) |
-| **Channel lead registration system** | Launched the Baojing Hangtu website and built a lead-registration CRM on Tencent CloudBase to unify source tracking, duplicate-registration checks, and channel ownership, supporting follow-up by five B2B channel teams. | [FDE case study](https://ssrqy.cn/work/#fde) · [Public website](https://aihangtu.com/) |
+| **Qianyu Operations Workbench (v1.5.0)** | Electron desktop workbench enforcing a strict boundary between LLM WeCom drafting (with role- and project-scoped memory) and deterministic `SQLite` `BEGIN IMMEDIATE` + ES `BigInt` integer-cent commissions/clawbacks, SHA256 window capture (`reconcilePendingCaptures`), and 50-block 3-way Lark sync. | [Live Sandbox & Specs](https://ssrqy.cn/en/projects/operations/) · [Ledger Repo](https://github.com/qy70/integer-cent-ledger) |
+| **Multi-Agent Orchestration Workspace** | Decouples durable role Skills & I/O contracts from 4D runtime routing (Role × Agent × Model × Reasoning Effort), supporting 7 local CLI/IDE probes, explicit HITL approval gates, partial-stage rejection recovery, and reviewed writebacks. | [Architecture & State Simulator](https://ssrqy.cn/en/projects/agents/) · [Governance Protocol](https://github.com/qy70/agent-context-governance) |
+| **Channel Portal & CloudBase Lead CRM** | Shipped unified channel portal and B2B lead registration CRM preventing claim collisions across five partner teams, anchored by frontline acquisition & operational playbooks. | [Public Portal](https://aihangtu.com/) · [Channel Cases & Mind Maps](https://ssrqy.cn/en/cases/) |
 
-I use models for drafting and reasoning. Code handles permissions, customer IDs, and financial rules. I use automated regression tests to check those rules and human review for customer-facing sends.
+Models handle semantic reasoning and drafting; deterministic code owns permissions, customer IDs, and ledger math. Backed by unit/E2E regression checks and explicit human approval gates before external sends.
 
-## Personal projects & open source
+## Personal AI Product & Open Source
 
-| Project | What it does |
-|---|---|
-| [Ta (祂)](https://ssrqy.cn/work/#ta) | An Android and web AI companion with two-pass memory retrieval, separate ownership for stored facts, and human edit locks. [Try it](https://ssrqy.cn/ta/app/) |
-| [Qianyu QQ Agent](https://github.com/qy70/qianyu) | A desktop agent host with per-account memory and local document retrieval. |
-| [Agent Context Governance](https://github.com/qy70/agent-context-governance) | A reusable AGENTS.md protocol, topic knowledge base template, and workspace check. |
-| [Directory-First Retrieval](https://github.com/qy70/directory-first-retrieval) | A two-pass context retrieval reference implementation with token budgeting. |
-| [Integer-Cent Ledger](https://github.com/qy70/integer-cent-ledger) | A BigInt ledger for tiered commissions, refund clawbacks, and auditable records. |
-| [FDE Portfolio Source](https://github.com/qy70/ssrqy-work-portfolio) | The HTML, CSS, and JavaScript behind my bilingual portfolio. |
+| Project | What It Demonstrates | Links |
+|---|---|---|
+| **Ta — Long-Memory AI (Android v2.1.4 & Web PWA)** | Deterministic `3+11` two-pass directory retrieval under a 70% context budget, `worldviewGuard.ts` era tool pruning, tail-appended timestamps preserving KV Cache prefixes, and validated import/readback of a `34,883-message` DeepSeek archive. | [Architecture](https://ssrqy.cn/en/projects/ta/) · [Try Web App](https://ssrqy.cn/ta/app/) · [Retrieval Reference](https://github.com/qy70/directory-first-retrieval) |
+| **Qianyu QQ Agent** | Desktop agent host with per-account memory isolation and local document retrieval. | [github.com/qy70/qianyu](https://github.com/qy70/qianyu) |
+| **Agent Context Governance** | Reusable `AGENTS.md` protocol, topic knowledge base template, and workspace validator (`MIT`). | [github.com/qy70/agent-context-governance](https://github.com/qy70/agent-context-governance) |
+| **Directory-First Retrieval** | Hierarchical two-pass context retrieval reference implementation with token budgeting. | [github.com/qy70/directory-first-retrieval](https://github.com/qy70/directory-first-retrieval) |
+| **Integer-Cent Ledger** | ES `BigInt` integer-cent ledger for tiered commissions, refund clawbacks, and auditability. | [github.com/qy70/integer-cent-ledger](https://github.com/qy70/integer-cent-ledger) |
+| **Portfolio Source** | Bilingual portfolio static site architecture and interactive sandboxes. | [github.com/qy70/ssrqy-work-portfolio](https://github.com/qy70/ssrqy-work-portfolio) |
 
-I work in Mandarin and use AI tools for written English documentation and asynchronous collaboration.
+- **Collaboration**: Mandarin (Native) · English (Technical reading & async written collaboration) · **UTC+8 (SGT-Aligned)**
 
-[中文 FDE 案例](https://ssrqy.cn/work/?lang=zh#fde) · [中文简历](https://ssrqy.cn/resume/Qianyu-FDE-ZH.pdf)
+[中文主站与数字分身](https://ssrqy.cn/) · [中文简历（PDF）](https://ssrqy.cn/resume/Qianyu-FDE-ZH.pdf) · [English Résumé (PDF)](https://ssrqy.cn/resume/Qianyu-FDE-EN.pdf)

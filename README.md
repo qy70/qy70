@@ -6,20 +6,22 @@
 
 <p align="center">
   <strong>Independent AI Systems &amp; Local-First Product Builder</strong><br>
-  Multi-Agent Desktop Runtimes · Bounded Context &amp; Long-Term Memory · Deterministic Business Execution
+  Agent workflows, long-memory apps, and business systems with human review
 </p>
 
 <p align="center">
   <a href="https://ssrqy.cn/"><img src="https://img.shields.io/badge/Website-ssrqy.cn-27272a?style=flat-square" alt="Website ssrqy.cn"></a>
-  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/Flagship-QY_Workspace_v2.1.0--beta.2-2f6fed?style=flat-square" alt="QY Workspace v2.1.0-beta.2"></a>
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/Flagship-QY_Workspace-2f6fed?style=flat-square" alt="QY Workspace beta"></a>
   <a href="mailto:qy20040625@gmail.com"><img src="https://img.shields.io/badge/Email-qy20040625%40gmail.com-27272a?style=flat-square" alt="Email"></a>
 </p>
 
 ---
 
-## Primary Flagship — [QY Workspace (`qy-workspace`)](https://github.com/qy70/qy-workspace)
+## Flagship: [QY Workspace](https://github.com/qy70/qy-workspace)
 
-**From Using AI to Organizing AI.** A native **macOS Apple Silicon** desktop workspace that unifies the AI CLIs you already use (`Antigravity / Gemini`, `Codex`, `DeepSeek`, `WorkBuddy`) into an exam-certified team running inside OS sandboxes over durable SQLite WAL state.
+Put the AI tools already on your Mac to work on one project. If a draft fails review, rerun just that step, keep the approved upstream work, and sign off on the revision.
+
+**[See the 30-second walkthrough](https://ssrqy.cn/en/projects/agents/#agents-walkthrough)** · **[Download the macOS beta](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2)**
 
 <p align="center">
   <a href="https://github.com/qy70/qy-workspace">
@@ -31,29 +33,20 @@
   </a>
 </p>
 
-- **Read-Only Cognitive Control Plane**: Negation-first dual-language router + project/TTL-bound transient `turn_grant` prevent unintended file edits or auto-dispatch.
-- **9-State Anti-Spoof Employee Gate**: Roles pass real-model exams (`_exams/` portable receipts) and isolated trial tasks before reaching `published` workflow eligibility.
-- **Durable WAL & macOS Seatbelt Sandbox**: Schema v4 lease concurrency, 2PC `.staging/` snapshots, `SIGKILL` crash reconciliation, and kernel `sandbox-exec` write locks.
-- **Public Beta Release (`v2.1.0-beta.2`)**: Bundled `CPython 3.11.18` + `11` Cython `arm64` `.so` modules (`25.2 MiB` `.dmg`, verified `10/10` on `macOS 26.6 arm64`; Ad-hoc signed).
+## Projects and source availability
 
-**[Repository](https://github.com/qy70/qy-workspace)** &nbsp;·&nbsp; **[Download `v2.1.0-beta.2` (.dmg)](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2)** &nbsp;·&nbsp; **[Architecture &amp; Specs (`ssrqy.cn`)](https://ssrqy.cn/en/projects/agents/)**
-
----
-
-## Products &amp; Open-Source Repositories
-
-| # | Product / Project | Platform &amp; Scope | Core Architecture | Live Demo &amp; Repo |
-| --- | --- | --- | --- | --- |
-| **01** | **QY Workspace** | macOS `arm64` Desktop (`v2.1.0-beta.2` Pre-Release + Public Docs/Schemas) | Read-only Main AI, 9-state exam gate, SQLite WAL lease engine, 2PC staging, Seatbelt SBPL isolation | [`qy70/qy-workspace`](https://github.com/qy70/qy-workspace) · [Specs](https://ssrqy.cn/en/projects/agents/) |
-| **02** | **Ta (「祂」) — Long-Memory AI** | Android `v2.1.4` + Web PWA + MIT Core Engine (`24/24` tests) | `3+11` two-pass directory retrieval (`70%` budget), 4-subject memory + `factKey` user locks, `worldviewGuard` tool pruning | [`qy70/ta-long-memory`](https://github.com/qy70/ta-long-memory) · [Web App](https://ssrqy.cn/ta/app/) · [Specs](https://ssrqy.cn/en/projects/ta/) |
-| **03** | **Qianyu Workbench** | Electron Desktop `v1.5.0` + MIT Ledger Engine (`32/32` tests) | Separates LLM semantic drafting from deterministic ES `BigInt` integer-cent commissions, clawbacks &amp; SHA-256 audit chains | [`qy70/qianyu-workbench`](https://github.com/qy70/qianyu-workbench) · [Interactive Sandbox](https://ssrqy.cn/en/projects/operations/) |
-| **04** | **Qianyu QQ Agent (`0.3.14`)** | Open-Source Windows Desktop App (Python + `pywebview`) | Multi-account QQ AI agent host with identity recognition, per-account memory isolation &amp; clean neutral packaging | [`qy70/qianyu`](https://github.com/qy70/qianyu) |
+| Project | What it does | What's public |
+| --- | --- | --- |
+| [QY Workspace](https://github.com/qy70/qy-workspace) | Assign work to local AI tools and approve the results. | Apple Silicon beta, docs and schemas; proprietary core |
+| [Ta (祂)](https://github.com/qy70/ta-long-memory) | Recall and correct memories across conversations. | MIT retrieval and tool-gating modules; full app source is private |
+| [Qianyu Workbench](https://github.com/qy70/qianyu-workbench) | Review AI drafts and settle commissions without model arithmetic. | MIT BigInt ledger engine; desktop app and private integrations are closed |
+| [Qianyu QQ Agent (千鱼)](https://github.com/qy70/qianyu) | Run and manage a Windows QQ bot locally. | GPL-3.0 program source; assets and third-party components have separate terms |
 
 ---
 
 ## Engineering Principles
 
-- **Models reason; deterministic code owns authority.** State machines, permissions, directory containment (`HTTP 400`), money (`BigInt`), and SHA-256 verification stay in pure deterministic code.
+- **Models reason; deterministic code owns authority.** Permissions, approvals, and money calculations stay in code.
 - **Explicit human confirmation before external side effects.** Read-only analysis by default; side effects require bounded grants or review sign-off.
 - **Publish what is verifiable, disclose boundaries honestly.** Every shipped system states exact OS verification scope, public-beta isolation rules, and test assumptions upfront.
 
